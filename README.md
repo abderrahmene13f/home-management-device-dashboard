@@ -54,5 +54,4 @@ Edit `Devices:Items` in `appsettings.json` to add devices. A device is online wh
 ## Important
 This is the dashboard extension, not a replacement for the original emulator repository. Start the emulator first. The dashboard deliberately does not expose arbitrary operating-system command execution; command controls should only be implemented using a verified allow-list from the emulator's `/config` endpoint.
 
-## Suggested public repository name
-`home-management-device-dashboard`
+
